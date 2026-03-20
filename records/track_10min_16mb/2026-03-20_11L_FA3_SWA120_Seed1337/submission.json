@@ -1,0 +1,12 @@
+{
+  "author": "vadim borisov (tabularis.ai)",
+  "github_id": "unnir",
+  "name": "11L FA3 + SWA/120 seed1337 (val_bpb: 1.1328)",
+  "blurb": "11 layers, int6 quant, FA3, SWA every 120 steps (13 checkpoint avg vs standard 200/7), OrthoInit + muP, SmearGate + BigramHash(2048), NTK RoPE, WD 0.04. 15.9MB artifact. Improved SWA frequency is the key difference from prior SOTA.",
+  "date": "2026-03-20T19:45:00Z",
+  "val_loss": 1.91270504,
+  "val_bpb": 1.13281466,
+  "bytes_total": 15916771,
+  "bytes_code": 64415,
+  "seed": 1337
+}
