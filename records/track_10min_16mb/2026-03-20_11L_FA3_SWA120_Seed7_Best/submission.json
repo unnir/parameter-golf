@@ -1,0 +1,12 @@
+{
+  "author": "vadim borisov (tabularis.ai)",
+  "github_id": "unnir",
+  "name": "11L FA3 + SWA/120 seed7 (val_bpb: 1.1343)",
+  "blurb": "11 layers, int6 quant, FA3, SWA every 120 steps (13 checkpoint avg), OrthoInit + muP, SmearGate + BigramHash(2048), NTK RoPE, WD 0.04. Seed=7. Val every 2000. 15.7MB artifact.",
+  "date": "2026-03-20T18:30:00Z",
+  "val_loss": 1.91527344,
+  "val_bpb": 1.13433581,
+  "bytes_total": 15708335,
+  "bytes_code": 64454,
+  "seed": 7
+}
