@@ -1,0 +1,16 @@
+{
+  "author": "vadim borisov (tabularis.ai)",
+  "github_id": "unnir",
+  "name": "11L MTP + FA3 + SWA + OrthoInit (val_bpb: 1.1435)",
+  "blurb": "11 layers with int6 per-row on all MLP+attention weights, zstd-22. MTP auxiliary loss (1 head, weight 0.2, excluded from export). SWA 8 checkpoint average. OrthoInit + muP scaling. SmearGate + BigramHash(2048x128). FA3 + NTK RoPE. WD 0.04 (Muon+AdamW). Sliding window eval stride=64, seq=2048.",
+  "date": "2026-03-20T17:30:00Z",
+  "val_loss": 1.93072907,
+  "val_bpb": 1.14348953,
+  "pre_quant_val_loss": 1.9487,
+  "pre_quant_val_bpb": 1.1541,
+  "int6_zstd_val_loss": 1.93072907,
+  "int6_zstd_val_bpb": 1.14348953,
+  "bytes_total": 15796472,
+  "bytes_model_int6_zstd": 15732018,
+  "bytes_code": 64454
+}
