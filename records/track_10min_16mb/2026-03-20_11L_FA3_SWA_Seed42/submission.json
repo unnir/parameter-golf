@@ -1,0 +1,17 @@
+{
+  "author": "vadim borisov (tabularis.ai)",
+  "github_id": "unnir",
+  "name": "11L FA3 + SWA + OrthoInit seed42 (val_bpb: 1.1352)",
+  "blurb": "11 layers with int6 per-row on all MLP+attention weights, zstd-22. SWA 7 checkpoint average. OrthoInit + muP scaling. SmearGate + BigramHash(2048x128). FA3 + NTK RoPE. WD 0.04 (Muon+AdamW). Sliding window eval stride=64, seq=2048. Seed=42.",
+  "date": "2026-03-20T17:50:00Z",
+  "val_loss": 1.91675665,
+  "val_bpb": 1.13521426,
+  "pre_quant_val_loss": 1.9355,
+  "pre_quant_val_bpb": 1.1463,
+  "int6_zstd_val_loss": 1.91675665,
+  "int6_zstd_val_bpb": 1.13521426,
+  "bytes_total": 15844594,
+  "bytes_model_int6_zstd": 15780140,
+  "bytes_code": 64454,
+  "seed": 42
+}
